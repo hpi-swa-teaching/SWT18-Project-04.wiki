@@ -10,10 +10,10 @@ Our coding Conventions for the project go here.
 
 ## Coding style
 1. A dot (**.**) ends every statement except for
-* return statements (^ self)
-* the last statement in a block, there the dot has to go after the bracket  (statement].)
-2. There is no space in between the statement and the dot (statement.)
-3. There is a space in between the return and the statement to be returned (^ statement)
+* return statements `^ self`
+* the last statement in a block, there the dot has to go after the bracket  `statement].`
+2. There is no space in between the statement and the dot `statement.`
+3. There is a space in between the return and the statement to be returned `^ statement`
 4. Temporary variables should not be capitalized
 5. Temporary variables should not have the same name as instance variables or messages
 6. Temporary variables should only be used for one purpose
