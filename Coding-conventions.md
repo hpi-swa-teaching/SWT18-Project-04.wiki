@@ -18,7 +18,9 @@ Our coding Conventions for the project go here.
 5. Temporary variables should not have the same name as instance variables or messages
 6. Temporary variables should only be used for one purpose
 7. Messages taking blocks as argument should be written as follows:\
-```ifTrue:[statement].```\
-```ifTrue:[\
-   statement1.\
-   statement2].```
+`ifTrue:[statement].`
+```
+ifTrue:[
+   statement1.
+   statement2].
+```
