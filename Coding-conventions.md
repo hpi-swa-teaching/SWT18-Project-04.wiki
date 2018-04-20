@@ -7,6 +7,7 @@ Our coding Conventions for the project go here.
 2. Always use a specific message for constants used (thus avoid magic values)
 3. Comment in english
 4. Keep class comments up-to-date every time you modify the class
+5. Always define two accessor messages per instance variable
 
 ## Coding style
 1. A dot (**.**) ends every statement except for
@@ -23,4 +24,11 @@ Our coding Conventions for the project go here.
 ifTrue:[
    statement1.
    statement2].
+```
+8. Reciever should be seperated from message in a cascade
+```
+self
+   message1;
+   message2;
+   yourself.
 ```
