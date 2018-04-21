@@ -14,3 +14,4 @@ lastExpected do: [ :match |
 	((aString alike: shortEx) >= aString size) ifTrue:
 		[allExpected add: shortEx]].
 ```
+This examle will output this collection: `an OrderedCollection('ifFi' 'ifFa' 'ifFa')`
