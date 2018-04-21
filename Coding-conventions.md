@@ -8,6 +8,7 @@ Our coding Conventions for the project go here.
 3. Comment in english
 4. Keep class comments up-to-date every time you modify the class
 5. Always define two accessor messages per instance variable
+6. Don't leave a free line in between message header and body.
 
 ## Coding style
 1. A dot (**.**) ends every statement except for
