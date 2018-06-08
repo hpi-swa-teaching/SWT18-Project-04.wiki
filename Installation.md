@@ -1,0 +1,8 @@
+If you decided you want to give our autocorrection for Squeak a try, you can install it by executing the following code in your image:
+
+```
+Metacello new
+  baseline: 'AutoCorrection';
+  repository: 'github://hpi-swa-teaching/SWT18-Project-04:%versionYouWantToLoad%/packages';
+  load.
+```
