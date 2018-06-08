@@ -6,3 +6,5 @@ Metacello new
   repository: 'github://hpi-swa-teaching/SWT18-Project-04:%versionYouWantToLoad%/packages';
   load.
 ```
+
+After loading our project you have the ability to turn the autocorrection on/off in your preferences browser.
