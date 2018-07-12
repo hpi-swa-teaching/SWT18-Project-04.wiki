@@ -16,3 +16,6 @@ The ACContext is initialized before the keystroke is handled by the system. The 
 The controller talks to the model first. It defines the String for that the model should do its calculations by calling ``` narrowString: aString ``` on the model instance it has saved in ``` acmodel ``` before the Keystroke is handled by the system.
 
 After it was handled the controller tells the model to do its calculations by calling its method ``` generateEntries ```
+
+## Controller -> View communication
+The controller opens the view (ACMenuMorph) multiple times due to legacy code taken from the OCompletion. First the menu is opened before the keystroke is handled by the system to ensure, that it is open to allow for handling after the keystroke went through the system. To open the menu the controller calls its own method ``` openMenuFor: anEditor ```. This Method first closes the existing menu for updating purposes. Afterwards it creates a new menu using the creation-method ``` controller: anACController position: anInteger ``` and sets its ``` model ``` to the ACModel instance the controller saved. Then the ``` open ``` method is called on the created ACMenuMorph which handles everything else.
