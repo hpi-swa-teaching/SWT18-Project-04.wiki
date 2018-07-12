@@ -9,6 +9,9 @@ The keystroke handling and processing is only done in the ACController. It's met
 
 are always executed before and after each Keystroke is processed by the Squeak core. This does introduce the challenge, that oftentimes anything is screwed up and called by one of these methods you cannot type anything anymore.
 
+## Context initialization
+The ACContext is initialized before the keystroke is handled by the system. The controller calls its own method ``` initializeContextFor: anEditor ```. This Method will then create and initialize the context with a class (usually nil) source string (the text in the current editor) and a position using the creation-method ``` class: aClass source: aString position: anInteger ```. Afterwards the method ``` compute ``` is called on the newly created context to initiate the computation of all context-relevant information based on the source string.
+
 ## Controller -> Model communication
 The controller talks to the model first. It defines the String for that the model should do its calculations by calling ``` narrowString: aString ``` on the model instance it has saved in ``` acmodel ``` before the Keystroke is handled by the system.
 
