@@ -1,5 +1,3 @@
-Welcome to the SWT18-Project-04 wiki!
+Welcome to the Autocorrect for Squeak project wiki!
 
-General information goes here.
-
-This is a project looking to implement Autocorrection for Squeak.
+This GitHub-Wiki is used as a loose documentation for the project to allow for fast and easy introduction into the topic and the code base for further work.
