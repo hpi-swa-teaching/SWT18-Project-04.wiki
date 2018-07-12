@@ -3,7 +3,15 @@ If you decided you want to give our autocorrection for Squeak a try, you can ins
 ```
 Metacello new
   baseline: 'AutoCorrection';
-  repository: 'github://hpi-swa-teaching/SWT18-Project-04:%versionYouWantToLoad%/packages';
+  repository: 'github://hpi-swa-teaching/SWT18-Project-04:%versionOrCommitYouWantToLoad%/packages';
+  load.
+```
+Example for release v0.4:
+
+```
+Metacello new
+  baseline: 'AutoCorrection';
+  repository: 'github://hpi-swa-teaching/SWT18-Project-04:v0.4/packages';
   load.
 ```
 
