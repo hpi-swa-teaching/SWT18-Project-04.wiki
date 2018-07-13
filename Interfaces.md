@@ -21,4 +21,4 @@ After it was handled the controller tells the model to do its calculations by ca
 The controller opens the view (ACMenuMorph) multiple times due to legacy code taken from the OCompletion. First the menu is opened before the keystroke is handled by the system to ensure, that it is open to allow for handling after the keystroke went through the system. To open the menu the controller calls its own method ``` openMenuFor: anEditor ```. This Method first closes the existing menu for updating purposes. Afterwards it creates a new menu using the creation-method ``` controller: anACController position: anInteger ``` and sets its ``` model ``` to the ACModel instance the controller saved. Then the ``` open ``` method is called on the created ACMenuMorph which handles the displaying of the morph and its contents.
 
 ## Model -> Strategy communication
-
+The model and strategy interaction is both-sided. First of all the model knows what lists or tables to provide if a strategy asks for one. This is executed when the method ``` getListofType: aSymbol ``` is called on the model instance any strategy has saved. 
